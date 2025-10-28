@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Book Store</string>
+
+    <!-- Navigation -->
+    <string name="books">Sách</string>
+    <string name="orders">Đơn hàng</string>
+
+    <!-- Books Fragment -->
+    <string name="search_book">Tìm kiếm sách</string>
+    <string name="khoa_hoc">Khoa học</string>
+    <string name="van_hoc">Văn học</string>
+    <string name="thieu_nhi">Thiếu nhi</string>
+
+    <!-- Orders Fragment -->
+    <string name="select_customer">Chọn khách hàng</string>
+
+    <!-- Dialog Add Order -->
+    <string name="select_book">Chọn sách</string>
+    <string name="order_date">Ngày đặt hàng</string>
+    <string name="select_date">Chọn ngày</string>
+    <string name="quantity">Số lượng</string>
+    <string name="enter_quantity">Nhập số lượng</string>
+    <string name="total_amount">Thành tiền: 0đ</string>
+    <string name="add_order">Thêm đơn hàng</string>
+
+    <!-- Common -->
+    <string name="create">Tạo</string>
+    <string name="cancel">Hủy</string>
+    <string name="success_message">Đã tạo đơn hàng thành công</string>
+    <string name="error_message">Vui lòng điền đầy đủ thông tin</string>
+</resources>
